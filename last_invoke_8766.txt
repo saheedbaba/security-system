@@ -1,0 +1,2 @@
+﻿200
+{"success":true,"matched":true,"score":1,"details":{"probeMinutiae":171,"galleryMinutiae":171,"matchedPairs":171,"threshold":0.35,"alignmentAngleDeg":0}}
