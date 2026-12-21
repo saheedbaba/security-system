@@ -2,7 +2,8 @@
     <div class="w-full">
         <div class="mb-6 flex justify-center">
             <div class="flex h-24 w-24 items-center justify-center rounded-full border border-slate-200 bg-white p-0 shadow-sm">
-                <img src="{{ asset('img/marshal-logo.jpeg') }}" alt="Marshal Security System" class="h-full w-full object-contain" />
+                <!-- <img src="{{ asset('img/marshal-logo.jpeg') }}" alt="Marshal Security System" class="h-full w-full object-contain" /> -->
+                 <h2>Bayou Security Services</h2>
             </div>
         </div>
 
